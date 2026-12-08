@@ -29,7 +29,7 @@ termux-setup-storage
 2. **`battery.py`** — Monitors battery percentage, health, status, and temperature via `termux-battery-status` with low-battery warnings.
    * Run: `python battery.py`
 3. **`wifi.py`** — Pulls SSID, IP, and signal strength (dBm) via `termux-wifi-connectioninfo`, rates the connection, and pushes a status notification.
-   * Run: `python wifi.py`
+   * Run: `python wifi_info.py`
 4. **`clipboard.py`** — Logs clipboard text with timestamps to `clipboard_history.txt`, ignores empty clips, sends preview notifications, and speaks out loud if you copy `"bruh"`.
    * Run: `python clipboard.py` | View logs: `cat clipboard_history.txt`
 
